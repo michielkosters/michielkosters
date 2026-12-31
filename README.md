@@ -7,7 +7,7 @@ Website: [sites.google.com/site/kosters](https://sites.google.com/site/kosters/)
 
 ## Featured: Causal World Models in JEPA ([`michielkosters/jepa`](https://github.com/michielkosters/jepa))
 
-A minimal, mathematically grounded two-paper program (built with **Gemini Neon**) resolving the foundational failure modes of **decoder-free, reward-free, slot-free, EMA-free Joint-Embedding Predictive Architectures (JEPAs)** across all three tiers of physical causality:
+A minimal, mathematically grounded two-paper program (built with **Gemini Neon**) targeting the **Predictability–Controllability** and **History–Leakage** dilemmas in **decoder-free, reward-free, slot-free, EMA-free Joint-Embedding Predictive Architectures (JEPAs)**:
 
 <table>
   <tr>
@@ -16,20 +16,20 @@ A minimal, mathematically grounded two-paper program (built with **Gemini Neon**
         <img src="https://raw.githubusercontent.com/michielkosters/ace-jepa/main/paper/ace_jepa_demo.gif" width="100%" alt="ACE-JEPA 3D OGBench-Cube + DAVIS-2017 Demo" />
       </a>
       <br />
-      <b>Paper 1: <a href="https://github.com/michielkosters/ace-jepa">ACE-JEPA</a> (12 Lines, MDPs)</b>
+      <b>Paper 1: <a href="https://github.com/michielkosters/ace-jepa">ACE-JEPA</a> (MDPs)</b>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/michielkosters/bace-jepa">
         <img src="https://raw.githubusercontent.com/michielkosters/bace-jepa/main/paper/bace_jepa_demo.gif" width="100%" alt="BACE-JEPA Behind-Pillar Belief Tracking Demo" />
       </a>
       <br />
-      <b>Paper 2: <a href="https://github.com/michielkosters/bace-jepa">BACE-JEPA</a> (15 Lines, POMDPs)</b>
+      <b>Paper 2: <a href="https://github.com/michielkosters/bace-jepa">BACE-JEPA</a> (POMDPs)</b>
     </td>
   </tr>
 </table>
 
-- **[`ACE-JEPA`](https://github.com/michielkosters/ace-jepa) (Paper 1 — Tier 1 + Tier 2 in MDPs):** 12-line drop-in solving the *Predictability–Controllability Dilemma* via counterfactual action InfoNCE through the frozen predictor's energy + self-gated Gaussian IB (`1.000 / 1.000 / 0.000` LG-MDP, `4.16×` Tier-2 on `Push-T 224×224`, `2.83×` `LeWM` on `OGBench-Cube + DAVIS-2017`, `2.54×` `LeWM` on real-world `DROID 224×224`).
-- **[`BACE-JEPA`](https://github.com/michielkosters/bace-jepa) (Paper 2 — Tier 1 + Tier 2 + Tier 3 in POMDPs):** 15-line drop-in solving the *History–Leakage Dilemma* and *Catastrophic Action-Leakage* (`33,500×` pixel-sensitivity collapse) via strictly action-free observation targets + 1-line Residual Belief (`R²(u)=0.951` hidden gain, `42.2%` visual MPC vs `0.5%` `Pixel-RSSM` & `1.0%` `RNN-LeWM`, `3.3×` occluded arm tracking on real-world `DROID 224×224`, monotonic $H=12$ scaling & 95% policy confounding).
+- **[`ACE-JEPA`](https://github.com/michielkosters/ace-jepa) (Paper 1 — Tier 1 + Tier 2 in MDPs):** Compact drop-in solving the *Predictability–Controllability Dilemma* via counterfactual action InfoNCE through the frozen predictor's energy + self-gated Gaussian IB (`1.000 / 1.000 / 0.000` LG-MDP, `4.16×` Tier-2 on `Push-T 224×224`, `2.83×` `LeWM` on `OGBench-Cube + DAVIS-2017`, `2.54×` `LeWM` on real-world `DROID 224×224`).
+- **[`BACE-JEPA`](https://github.com/michielkosters/bace-jepa) (Paper 2 — Tier 1 + Tier 2 + Tier 3 in POMDPs):** Compact drop-in solving the *History–Leakage Dilemma* and *Catastrophic Action-Leakage* (`33,500×` pixel-sensitivity collapse) via strictly action-free observation targets + 1-line Residual Belief (`R²(u)=0.951` hidden gain, `42.2%` visual MPC vs `0.5%` `Pixel-RSSM` & `1.0%` `RNN-LeWM`, `3.3×` occluded arm tracking on real-world `DROID 224×224`, monotonic $H=12$ scaling & 95% policy confounding).
 - **Overview & Unified Benchmarks:** [`michielkosters/jepa`](https://github.com/michielkosters/jepa)
 
 ---
