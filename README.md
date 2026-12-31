@@ -20,7 +20,7 @@ A minimal, mathematically grounded two-paper program (built with **Gemini Neon**
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/michielkosters/bace-jepa">
-        <img src="https://raw.githubusercontent.com/michielkosters/bace-jepa/main/paper/bace_viral_30fps.gif" width="100%" alt="BACE-JEPA Behind-Pillar Belief Tracking Demo" />
+        <img src="https://raw.githubusercontent.com/michielkosters/bace-jepa/main/paper/drone_ring_hunter_30fps.gif" width="100%" alt="BACE-JEPA Behind-Pillar Belief Tracking Demo" />
       </a>
       <br />
       <b>Paper 2: <a href="https://github.com/michielkosters/bace-jepa">BACE-JEPA</a> (POMDPs)</b>
